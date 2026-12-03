@@ -5,7 +5,7 @@ Taller de Diseño de Interfaces · Universidad Adolfo Ibáñez · 2026 · Prof. 
 **Autor:** Pedro Claro
 
 ▶️ **Ver proyecto:** https://pclarow.github.io/Sonificac-on-de-imagenes/  
-🎬 **Video demostrativo:** _en preparación (se publica en el portafolio y aquí)_  
+🎬 **Video demostrativo:** https://pclarow.github.io/videos-proyectos/videos-livianos/sonificacion.mp4  
 📁 **Portafolio:** https://pclarow.github.io/Portafolio-Pedro-Claro/
 
 ## Descripción
